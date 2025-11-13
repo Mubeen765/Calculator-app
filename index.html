@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Calculator</title>
+<link rel="stylesheet" href="output.css">
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<style>
+    body{
+    background: linear-gradient(45deg, #0a0a0a, #3a4452);
+    }
+    .shadow{
+        box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1);
+    }
+    .shadows{
+         box-shadow: 8px 8px 15px rgba(255, 255, 255, 0.1),
+         -8px -8px 15px rgba(255, 255, 255, 0.1);
+    }
+</style>
+<body class=" flex items-center justify-center h-screen">
+
+    <div id="Calculator" class="w-85 h-100 rounded-[10px] border  shadows border-white z-10 ">
+        <input id="inputsee" type="text" name="" id="display" placeholder="0" class="text-[32px] text-white placeholder:text-white text-right pr-7    w-full rounded-t-[10px] h-20">
+
+        <div class="flex justify-evenly relative top-3">
+            <button class="text-green-400 text-[18px] shadow cursor-pointer w-13 h-13 rounded-[50%] ">AC</button>
+            <button class="text-green-400  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">DEL</button>
+            <button class="text-green-400  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">%</button>
+            <button class="text-green-400  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">/</button>
+        </div>
+
+        <div class="flex justify-evenly relative top-5">
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">7</button>
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">8</button>
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">9</button>
+            <button class="text-green-400  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">*</button>
+        </div>
+
+         <div class="flex justify-evenly relative top-7">
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">4</button>
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">5</button>
+            <button class="text-white  shadow cursor-pointer  text-[18px]  w-13 h-13 rounded-[50%]">6</button>
+            <button class="text-green-400  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">-</button>
+        </div>
+
+         <div class="flex justify-evenly relative top-9">
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">1</button>
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">2</button>
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">3</button>
+            <button class="text-green-400  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">+</button>
+        </div>
+
+         <div class="flex justify-evenly relative top-11">
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">00</button>
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">0</button>
+            <button class="text-white  shadow cursor-pointer  text-[18px] w-13 h-13 rounded-[50%]">.</button>
+            <button class="text-white  shadow cursor-pointer bg-[orange] font-medium text-[20px] w-13 h-13 rounded-[50%]">=</button>
+        </div>
+
+    </div>
+ 
+
+<script src="script.js"></script>
+</body>
+</html>
